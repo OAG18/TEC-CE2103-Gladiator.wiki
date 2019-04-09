@@ -1,1 +1,3 @@
-Welcome to the GladiatorCE2103 wiki!
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554791829/logo_para_github.png" width="500"/>
+</p>
