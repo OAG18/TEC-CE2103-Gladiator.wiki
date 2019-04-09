@@ -6,7 +6,7 @@
 
 ### Equipo:
 * **Oscar Araya Garbanzo** - *Desarrollador* - [OscarAraya18](https://github.com/OscarAraya18)
-* **Kevin Acevedo** - *Desarrollador* - [KeviinAcevedox](https://github.com/KeviinAcevedox)
+* **Kevin Acevedo Rodríguez** - *Desarrollador* - [KeviinAcevedox](https://github.com/KeviinAcevedox)
 * **Saymon Astúa Madrigal** - *Desarrollador* - [astuaTEC](https://github.com/astuaTEC)
 * **Kennet Mora Prado** - *Desarrollador* - [KennetMP](https://github.com/KennetMP)
 
