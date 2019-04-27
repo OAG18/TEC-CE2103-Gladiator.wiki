@@ -4,7 +4,7 @@
 <img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556384925/codigo_matriz_estrucutra.png" width="400"/>
 </p>
 
-> ¡Para ver esta imagen en grande, click [aquí](https://raw.githubusercontent.com/ErickCR12/Scrabble/master/ClientProject/images/Wiki_resources/Scrabble%20_User%20Story%20Map.jpg)!
+> Ver imagen en tamaño completo [aquí](https://camo.githubusercontent.com/12154374263413990b0059a5d3ceeeb20be2cc13/68747470733a2f2f7265732e636c6f7564696e6172792e636f6d2f6466696f6e716271652f696d6167652f75706c6f61642f76313535363338343932352f636f6469676f5f6d617472697a5f657374727563757472612e706e67)
 
 Se crea una matriz de **nodos de tipo NodoMatriz**, que representa la zona de intimidación, y se utiliza a lo largo de toda la ejecución del programa. Su creación corresponde a la de **dos listas doblemente enlazadas** que se **relacionan en dos dimensiones** (horizontal y vertical), y que son recorridas iniciando desde la esquina superior izquierda. Es la encargada de **contener toda la carga lógica** de la simulación:
 ```
