@@ -13,3 +13,8 @@ La Zona de Intimidación es una **cuadrícula de tamaño 10 x 10**. El juego, po
 La Zona de Intimidación tiene un único **punto de ingreso** y un único **punto de salida**. El punto de entrada debe ser la esquina superior izquierda y la salida debe ser la esquina inferior derecha.
 Para recorrer la zona de intimidación un gladiador debe utilizar el **algoritmo Pathfinding A*** y el otro debe
 utilizar el **algoritmo de Backtracking**.
+
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556323914/backtracking.gif" width="800"/>
+</p>
+
