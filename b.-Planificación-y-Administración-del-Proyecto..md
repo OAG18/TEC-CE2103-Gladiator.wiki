@@ -4,20 +4,20 @@
 
 | Historia de usuario | Descripción|
 | --- | --- |
-| Historia de usuario 1 | Yo como jugador quiero que se muestre en pantalla los atributos de los gladiadores, y el tiempo que tardó el sistema en encontrar la ruta |
-| Historia de usuario 2 | Yo como jugador quiero que los gladiadores simulen un movimiento automático por el tablero, según su método de pathfinding (A* o Backtracking) |
-| Historia de usuario 3 | Yo como jugador quiero que los gladiadores tengan atributos otorgados por el sistema: ID, nombre, probabilidad de supervivencia, generaciones esperadas para lograr la supervivencia, inteligencia emocional, condición física, fuerza en el tronco inferior, fuerza en el tronco superior y resistencia. |
-| Historia de usuario 4 | Yo como jugador quiero que el juego termine cuando un gladiador logre cruzar el tablero de simulación sin morir en el desplazamiento.|
-| Historia de usuario 5 | Yo como jugador quiero que cada tres iteraciones (intentos con nuevos gladiadores), las torres se muevan una posición aleatoria en alguna dirección adyacente por cada paso que de el gladiador en la matriz |
-| Historia de usuario 6 | Yo como jugador quiero que las torres enemigas hagan daño a los gladiadores según un rango determinado. |
-| Historia de usuario 7 | Yo como jugador quiero que se coloquen tres torres enemigas por cada iteración o intento que tengan los gladiadores por cruzar la zona de intimidación. |
-| Historia de usuario 8 | Yo como jugador quiero que existan tres tipos distintos de torres enemigas: flechas sencillas, flechas con fuego y flechas explosivas. |
-| Historia de usuario 9 | Yo como jugador quiero que la simulación inicie en la esquina superior izquierda, y la salida de la zona de intimidación se ubique en la esquina inferior derecha. |
-| Historia de usuario 10 | Yo como jugador quiero que sea el mejor gladiador de cada población el que intente cruzar la matriz de la zona de intimidación. |
-| Historia de usuario 11 | Diseñar el juego con un funcionamiento de tipo Cliente-Servidor |
-| Historia de usuario 12 | Crear un botón que permita a los jugadores terminar su turno |
-| Historia de usuario 13 | Actualizar constantemente el tablero con cada turno, y reflejar estos cambios en la  interfaz gráfica de los clientes |
-| Historia de usuario 14 | Programar un deck finito de 100 fichas de donde todos los jugadores reciben la cantidad que gastan al formar palabras |
+| 1 | Yo como jugador quiero que se muestre en pantalla los atributos de los gladiadores, y el tiempo que tardó el sistema en encontrar la ruta |
+| 2 | Yo como jugador quiero que los gladiadores simulen un movimiento automático por el tablero, según su método de pathfinding (A* o Backtracking) |
+| 3 | Yo como jugador quiero que los gladiadores tengan atributos otorgados por el sistema: ID, nombre, probabilidad de supervivencia, generaciones esperadas para lograr la supervivencia, inteligencia emocional, condición física, fuerza en el tronco inferior, fuerza en el tronco superior y resistencia. |
+| 4 | Yo como jugador quiero que el juego termine cuando un gladiador logre cruzar el tablero de simulación sin morir en el desplazamiento.|
+| 5 | Yo como jugador quiero que cada tres iteraciones (intentos con nuevos gladiadores), las torres se muevan una posición aleatoria en alguna dirección adyacente por cada paso que de el gladiador en la matriz |
+| 6 | Yo como jugador quiero que las torres enemigas hagan daño a los gladiadores según un rango determinado. |
+| 7 | Yo como jugador quiero que se coloquen tres torres enemigas por cada iteración o intento que tengan los gladiadores por cruzar la zona de intimidación. |
+| 8 | Yo como jugador quiero que existan tres tipos distintos de torres enemigas: flechas sencillas, flechas con fuego y flechas explosivas. |
+| 9 | Yo como jugador quiero que la simulación inicie en la esquina superior izquierda, y la salida de la zona de intimidación se ubique en la esquina inferior derecha. |
+| 10 | Yo como jugador quiero que sea el mejor gladiador de cada población el que intente cruzar la matriz de la zona de intimidación. |
+| 11 | Yo como jugador quiero que las poblaciones se vayan mejorando por medio de un algoritmo genético, que aumente las probabilidades de supervivencia de los gladiadores en la zona de intimidación. |
+| 12 | Yo como jugador quiero que existan dos civilizaciones de gladiadores, y que cada una evolucione de manera independiente. |
+| 13 | Yo como jugador quiero que la simulación se realice en un tablero que represente la zona de intimidación. |
+| 14 | Yo como jugador quiero que los gladiadores calculen la mejor ruta según su algoritmo de pathfinding definido, e intenten cruzar la zona de intimidación |
 | Historia de usuario 15 | Asociar un puntaje específico a cada ficha |
 | Historia de usuario 16 | Generar espacios multiplicadores en el tablero y la matriz de juego, tanto a nivel de lógica del servidor como de representación en la interfaz gráfica |
 | Historia de usuario 17 | Mostrar una tabla de puntajes con la puntuación de todos los jugadores de la partida |
