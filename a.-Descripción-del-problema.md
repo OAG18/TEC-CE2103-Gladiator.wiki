@@ -7,3 +7,9 @@ El juego debe gestionar **dos poblaciones de gladiadores**, de las cuales, en ca
 <p align="center">
 <img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556323457/git_gladiador_2.gif" width="800"/>
 </p>
+
+La Zona de Intimidación es una **cuadrícula de tamaño 10 x 10**. El juego, por cada partida iteración, debe
+**colocar de manera aleatoria obstáculos** que **reduzcan la resistencia** de cada uno de los **gladiadores**.
+La Zona de Intimidación tiene un único **punto de ingreso** y un único **punto de salida**. El punto de entrada debe ser la esquina superior izquierda y la salida debe ser la esquina inferior derecha.
+Para recorrer la zona de intimidación un gladiador debe utilizar el **algoritmo Pathfinding A*** y el otro debe
+utilizar el **algoritmo de Backtracking**.
