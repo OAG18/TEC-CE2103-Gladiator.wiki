@@ -1,6 +1,6 @@
 ***
 ## Matriz:
-Se crea una matriz de nodos de tipo NodoMatriz, que representa la zona de intimidación, y se utiliza a lo largo de toda la ejecución del programa. Es la encargada de contener toda la carga lógica de la simulación:
+Se crea una matriz de **nodos de tipo NodoMatriz**, que representa la zona de intimidación, y se utiliza a lo largo de toda la ejecución del programa. Es la encargada de **contener toda la carga lógica** de la simulación:
 
 ```
 1. Colocar a los dos gladiadores.
@@ -9,4 +9,23 @@ Se crea una matriz de nodos de tipo NodoMatriz, que representa la zona de intimi
 4. Infligir el daño de las torres enemigas a ambos gladiadores.
 5. Determinar si los gladiadores pueden completar su trayectoria por la zona de intimidación, o si mueren antes de terminar el recorrido.
 ```
-https://res.cloudinary.com/dfionqbqe/image/upload/v1556384925/codigo_matriz_estrucutra.png
+
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556384925/codigo_matriz_estrucutra.png" width="550"/>
+</p>
+
+## Lista Enlazada:
+Se crean dos listas enlazadas que almacenan a las dos poblaciones de gladiadores en objetos de tipo Nodo. Su funcionamiento es el de una lista enlazada en una dirección, y se implementa con la finalidad de tener una estructura que pueda crecer dinámicamente conforme crecen las poblaciones de gladiadores con el paso de las generaciones. Contrario a las estructuras de datos predefinidas por C++, esta lista enlazada permite un aumento constante en el tamaño de la misma, reservando memoria según sea requerido, en función de las bases de datos que contienen la información de las poblaciones.
+Sus principales funcionalidades son:
+
+```
+1. Representar dinámicamente el crecimiento de las poblaciones.
+2. Mostrar las características de los gladiadores según sean solicitadas por el sistema.
+3. Ofrecer los datos de las dos poblaciones al algoritmo genético para que este calcule el mejoramiento de las generaciones conforme se cruzan los individuos. 
+```
+
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556385601/codigo_lista_enlazada.png" width="550"/>
+</p>
+
+
