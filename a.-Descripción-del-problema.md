@@ -3,3 +3,7 @@ Se debe implementar un juego donde **un gladiador** debe atravesar una **zona de
 aplicación desktop en C++ y en el sistema operativo Linux.
 
 El juego debe gestionar **dos poblaciones de gladiadores**, de las cuales, en cada iteración del juego, debe **tomar el gladiador con mejores características** de cada población y hacerlos **atravesar la zona** de intimidación.
+
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556323318/Gif_gladiador.gif" width="700"/>
+</p>
