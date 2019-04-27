@@ -15,6 +15,6 @@ Para recorrer la zona de intimidación un gladiador debe utilizar el **algoritmo
 utilizar el **algoritmo de Backtracking**.
 
 <p align="center">
-<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556323914/backtracking.gif" width="600"/>
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556323914/backtracking.gif" width="400"/>
 </p>
 
