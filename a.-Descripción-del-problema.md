@@ -51,4 +51,5 @@ El juego debe mostrar las siguientes estadísticas:
 ➔ Tiempo que tardó cada gladiador para encontrar la ruta hacia la entrada al coliseo.
 ➔ Gráfico que permita describir el avance genético a través de las generaciones.
 ```
+
 El **juego termina** cuando alguno de los gladiadores **logre llegar al final** de la **zona de intimidación**.
