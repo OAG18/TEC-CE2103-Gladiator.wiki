@@ -33,7 +33,7 @@ Este algoritmo es un método perteneciente a la **clase Matriz**. Calcula la **d
 
 ## Funcionamiento del manejador de archivos:
 <p align="center">
-<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556342790/codigo_de_manejador_archivos.png" width="600"/>
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556342790/codigo_de_manejador_archivos.png" width="400"/>
 </p>
 
 > Ver imagen en tamaño completo [aquí](https://camo.githubusercontent.com/ba48747d315643d34c21c42c5a666d1f455fe20d/68747470733a2f2f7265732e636c6f7564696e6172792e636f6d2f6466696f6e716271652f696d6167652f75706c6f61642f76313535363334323739302f636f6469676f5f64655f6d616e656a61646f725f6172636869766f732e706e67)
