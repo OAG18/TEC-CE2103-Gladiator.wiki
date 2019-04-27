@@ -18,3 +18,16 @@ utilizar el **algoritmo de Backtracking**.
 <img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556323914/backtracking.gif" width="400"/>
 </p>
 
+Los **obstáculos** en la Zona de Intimidación corresponden a **torres que lanzan flechas** que disminuyen la
+resistencia de los Gladiadores que atraviesan la Zona de Intimidación. Existen **tres tipos** de obstáculos:
+● Flechas sencillas: ​ reducen una unidad de resistencia y tienen un alcance de una celda alrededor.
+● Flechas con fuego: ​ reduce el doble de las flechas sencillas y tienen un alcance de dos celdas
+alrededor.
+● Flechas con explosivos: ​ reduce el doble de las flechas con fuego y tienen un alcance de dos celdas
+alrededor.Por cada iteración el juego debe colocar tres obstáculos (cualquiera de los tres tipos). Los gladiadores se ven
+afectados por estos obstáculos al pasar por cualquiera de las celdas alrededor (dependiendo del alcance de
+los tipos de obstáculos). No se debe permitir poner obstáculos cuando el juego determine que no existe al
+menos una ruta para llegar al final de la zona de intimidación.
+Cada tres iteraciones se debe permitir que los obstáculos se muevan de lugar. Es decir, durante esa iteración
+las torres se deben mover (una posición por cada movimiento de los gladiadores) y cada paso que den los
+gladiadores debe encontrar la ruta de acuerdo al nuevo acomodo de los obstáculos.
