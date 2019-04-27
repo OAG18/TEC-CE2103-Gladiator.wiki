@@ -1,9 +1,17 @@
 ***
 
-## Matriz(int cantidadFilas, int cantidadColumnas):
+## Matriz (int cantidadFilas, int cantidadColumnas):
 <p align="center">
 <img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556337781/codigo_matriz.png" width="800"/>
 </p>
 
-Esta función es el constructor de la clase Matriz. Es la encargada de crear una matriz de **posiciones de tipo NodoMatriz**. Realiza recorridos **iterativos** para conseguir el tamaño necesario en ambas dimensiones (horizontal y vertical). Para luego poder recorrer los nodos en los **otros algoritmos** (A*, Backtracking, Colocación de torres), a la hora de ir creando estas posiciones, se les asigna una posición arriba, abajo, derecha e izquierda, que por defecto son iguales a un **nullptr**, debido a que esta memoria no ha sido asignada. Al ir avanzando la ejecución de la función, estas **posiciones se van completando** según la estructura requerida por la matriz.
+Este algorimo es el constructor de la clase Matriz. Es la encargada de crear una matriz de **posiciones de tipo NodoMatriz**. Realiza recorridos **iterativos** para conseguir el tamaño necesario en ambas dimensiones (horizontal y vertical). Para luego poder recorrer los nodos en los **otros algoritmos** (A*, Backtracking, Colocación de torres), a la hora de ir creando estas posiciones, se les asigna una posición arriba, abajo, derecha e izquierda, que por defecto son iguales a un **nullptr**, debido a que esta memoria no ha sido asignada. Al ir avanzando la ejecución de la función, estas **posiciones se van completando** según la estructura requerida por la matriz.
 La finalidad es crear una matriz que **desde cualquier punto se pueda acceder a su direcciones** superiores y laterales, que son **espacios de memoria** que contienen toda la información requerida para la evaluación del resto de la lógica del sistema.
+
+## MostrarMatriz ():
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556339307/codigo_mostrarmatriz.png" width="800"/>
+</p>
+
+Este algoritmo es un método perteneciente a la **clase Matriz**. Su finalidad es recorrer la matriz, por medio de sus posiciones **reservadas en memoria** que representan sus nodos, y mostrar la **característica deseada por el usuario**, en una representación gráfica imprimida **en la consola**. Al cambiar el argumento solicitado al NodoPosicion en el **cout** se pueden mostrar distintos atributos, como la presencia de torres enemigas, la distancia desde ese punto para salir de la matriz, o la posición actual de los gladiadores.
+
