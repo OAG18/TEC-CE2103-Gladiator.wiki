@@ -5,7 +5,8 @@
 <img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556337781/codigo_matriz.png" width="800"/>
 </p>
 
-https://camo.githubusercontent.com/67231db2bd36a4f9f44f5be9cca40c7d0a1b369c/68747470733a2f2f7265732e636c6f7564696e6172792e636f6d2f6466696f6e716271652f696d6167652f75706c6f61642f76313535363333373738312f636f6469676f5f6d617472697a2e706e67
+> Ver imagen en tamaño completo [aquí](
+https://camo.githubusercontent.com/67231db2bd36a4f9f44f5be9cca40c7d0a1b369c/68747470733a2f2f7265732e636c6f7564696e6172792e636f6d2f6466696f6e716271652f696d6167652f75706c6f61642f76313535363333373738312f636f6469676f5f6d617472697a2e706e67)
 
 Este algorimo es el constructor de la clase Matriz. Es la encargada de crear una matriz de **posiciones de tipo NodoMatriz**. Realiza recorridos **iterativos** para conseguir el tamaño necesario en ambas dimensiones (horizontal y vertical). Para luego poder recorrer los nodos en los **otros algoritmos** (A*, Backtracking, Colocación de torres), a la hora de ir creando estas posiciones, se les asigna una posición arriba, abajo, derecha e izquierda, que por defecto son iguales a un **nullptr**, debido a que esta memoria no ha sido asignada. Al ir avanzando la ejecución de la función, estas **posiciones se van completando** según la estructura requerida por la matriz.
 La finalidad es crear una matriz que **desde cualquier punto se pueda acceder a su direcciones** superiores y laterales, que son **espacios de memoria** que contienen toda la información requerida para la evaluación del resto de la lógica del sistema.
@@ -17,6 +18,8 @@ La finalidad es crear una matriz que **desde cualquier punto se pueda acceder a 
 <img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556339307/codigo_mostrarmatriz.png" width="800"/>
 </p>
 
+> Ver imagen en tamaño completo [aquí](https://camo.githubusercontent.com/30fcb41a7567f0bdbecc6652fe16e01381d5bf79/68747470733a2f2f7265732e636c6f7564696e6172792e636f6d2f6466696f6e716271652f696d6167652f75706c6f61642f76313535363333393330372f636f6469676f5f6d6f73747261726d617472697a2e706e67)
+
 Este algoritmo es un método perteneciente a la **clase Matriz**. Su finalidad es recorrer la matriz, por medio de sus posiciones **reservadas en memoria** que representan sus nodos, y mostrar la **característica deseada por el usuario**, en una representación gráfica imprimida **en la consola**. Al cambiar el argumento solicitado al NodoPosicion en el **cout** se pueden mostrar distintos atributos, como la presencia de torres enemigas, la distancia desde ese punto para salir de la matriz, o la posición actual de los gladiadores.
 
 ## calculoDistancia (int cantidadFilas, int cantidadColumnas):
@@ -24,12 +27,16 @@ Este algoritmo es un método perteneciente a la **clase Matriz**. Su finalidad e
 <img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556340528/codigo_de_calculo_de_distancia.png" width="800"/>
 </p>
 
+> Ver imagen en tamaño completo [aquí](https://camo.githubusercontent.com/e42025552e00ba785139ff495642d1911116ff9d/68747470733a2f2f7265732e636c6f7564696e6172792e636f6d2f6466696f6e716271652f696d6167652f75706c6f61642f76313535363334303532382f636f6469676f5f64655f63616c63756c6f5f64655f64697374616e6369612e706e67)
+
 Este algoritmo es un método perteneciente a la **clase Matriz**. Calcula la **distancia** desde el punto seleccionado (por medio de la fila y columna recibidas por parámetro) **hasta la salida** de la matriz de juego. Se evalúa la dimensión horizontal y vertical con la utilización de **dos ciclos for** que suman un uno por cada NodoMatriz que aparezcan en cada una de las direccciones. Finalmente, se aplica un valor absoluto de ese resultado numérico restado por un 18 (el peor caso, es decir, la mayor distancia que puede tener un nodo de la salida), para que se obtengan los valores en el orden esperado, y no invertidos debido al cálculo desde el punto inicial. Este algoritmo se utiliza en el **algoritmo de Pathfinding A***.
 
 ## Funcionamiento del manejador de archivos:
 <p align="center">
 <img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1556342790/codigo_de_manejador_archivos.png" width="600"/>
 </p>
+
+> Ver imagen en tamaño completo [aquí](https://camo.githubusercontent.com/ba48747d315643d34c21c42c5a666d1f455fe20d/68747470733a2f2f7265732e636c6f7564696e6172792e636f6d2f6466696f6e716271652f696d6167652f75706c6f61642f76313535363334323739302f636f6469676f5f64655f6d616e656a61646f725f6172636869766f732e706e67)
 
 Estos son varios algoritmos pertenecientes a la **clase ManejadorArchivos**. Esta clase se encarga de la **creación de archivos .txt** que funcionan como bases de datos para **guardar la información** de las dos poblaciones de gladiadores. La finalidad de estas bases de datos es almacenar y representar por cada iteración el **comportamiento y estadísticas genéticas** pertenecientes a **cada generación** de estas poblaciones. La principal utilidad es **graficar** al final de la simulación el mejoramiento genético de las características, desde que se generó la población inicial, **hasta que se cumplió con el objetivo** (salir de la zona de intimidación). En cuanto a funcionamiento, el constructor recibe como parámetro el nombre del archivo a crear dentro del módulo de bases de datos del proyecto, además de agregarle la terminación del documento de texto. Luego, se verifica que el archivo no exista, por medio del método **verificarExistenciaArchivo**. De no existir, se procede a crear el txt con el nombre contenido en el atributo ruta, con una estructura **"../recursos/basesDeDatos/nombreDelArchivo.txt"**. Finalmente, si se quiere escribir en esta base de datos, se llama al método **escribirEnArchivo**, que recibe por parámetro el mensaje, y luego de abrir el archivo solicitado con el atributo ruta, lo **agrega en la última línea**.
 
