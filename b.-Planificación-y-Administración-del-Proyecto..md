@@ -26,7 +26,7 @@
 
 ## Descomposición de cada historia de usuario en tareas:
 
-### Historia de Usuario 1:
+### Historia de usuario 1:
 ```
 a. Se crea una tabla en la interfaz por cada población de gladiadores.
 b. Se envía del servidor la información de cada gladiador que va a entrar a la zona de intimidación.
@@ -34,7 +34,7 @@ c. Se muestra en las tablas de la interfaz estas características.
 d. Se muestra el tiempo que tardaron los algoritmos de pathfinding en calcular la ruta para salir de la zona de intimidación.
 ```
 
-### Historia de Usuario 2:
+### Historia de usuario 2:
 ```
 a. Se calcula, dependiendo del algoritmo de pathfinding que le corresponda a cada población de gladiadores, la mejor ruta para salir de la zona de intimidación.
 b. Se envía esta información de las rutas al cliente, donde la interfaz dibujará el movimiento.
@@ -42,11 +42,44 @@ c. Se mueven los personajes que representan a los gladiadores dependiendo de las
 d. Se representa si uno de los personajes muere antes de lograr salir de la zona de intimidación, por medio de una animación característica.
 ```
 
-### Historia de Usuario 3:
+### Historia de usuario 3:
 ```
 a. Se genera un ID aleatorio para cada gladiador de las poblaciones.
 b. Se otorga un nombre aleatorio (definido dentro de un diccionario) a cada gladiador de las poblaciones.
 c. Se calcula la probabilidad de supervivencia (función de Fitness) en base a las otras características de cada gladiador.
 d. Se hace un cálculo estimado, en base a criterios estadísticos, de la cantidad de generaciones que faltan para lograr la supervivencia de la población en la zona de intimidación.
 e. Se otorga un valor aleatorio (dentro de unos parámetros establecidos) de inteligencia emocional, condición física, fuerza del tronco superior, fuerza del tronco inferior y resistencia.
+```
+
+### Historia de usuario 4:
+```
+a. Se infringe daño por cada paso que de el gladiador dentro del alcance del ataque de las torres enemigas.
+b. Se evalúa en cada posición de la matriz de juego que recorren los gladiadores si su resistencia es mayor a cero, es decir, que sigan con vida.
+c. Se evalúa que el gladiador consiga llegar al final de la zona de intimidación.
+```
+
+### Historia de usuario 5:
+```
+a. Se lleva un contador que determine en que iteración se debe realizar el movimiento de las torres por la zona de intimidación.
+b. Se deben recorrer todas las posiciones para determinar en cual existe una torre enemiga que debe ser movida.
+c. Se les indica a las torres enemigas encontradas que deben moverse una posición en cualquier dirección.
+d. Se evalúa que el movimiento que realicen las torres dejen al menos una posible ruta para que los gladiadores puedan salir de la matriz de juego.
+d. Se debe realizar un movimiento en una dirección por cada una de las torres cada vez que los gladiadores realicen un paso dentro de la zona de intimidación.
+```
+
+### Historia de usuario 6:
+```
+a. Se define que cada tipo de torre enemiga tenga un alcance y una magnitud de daño determinada.
+b. Se evalúa que al caminar los gladiadores estén dentro del alcance de las torres adyacentes de la matriz.
+c. Se infringe daño al gladiador en caso de estar dentro del alcance de las torres enemigas.
+```
+
+### Historia de usuario 7:
+```
+a. Se colocan tres torres enemigas por cada intento de cruzar la zona de intimidación.
+b. Se evalúa que las torres que se coloquen en la matriz lógica dejen al menos una posible ruta para que los gladiadores puedan salir del tablero de juego.
+c. Se especifica a los nodos de la matriz que ahora contienen un objeto de tipo torre, para que se pueda considerar el daño que los gladiadores sufren al caminar dentro del alcance de ataque.
+```
+
+### Historia de usuario 8:
 ```
