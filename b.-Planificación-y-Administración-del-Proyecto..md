@@ -83,3 +83,4 @@ c. Se especifica a los nodos de la matriz que ahora contienen un objeto de tipo 
 
 ### Historia de usuario 8:
 ```
+a. Se define el tipo de cada torre que se crea en las distintas iteraciones de la simulación.
