@@ -90,4 +90,40 @@ b. Se define el comportamiento de cada tipo de torre, ya que cada una tiene un a
 ### Historia de usuario 9:
 ```
 a. Se programa para que el movimiento de los jugadores inicie en la esquina superior izquierda de la matriz de juego.
-b. Se representa esta zona inicial 
+b. Se programan a los algoritmos de pathfinding para que consideren el punto final como la esquina inferior derecha.
+b. Se representa esta zona inicial y zona final en la interfaz del cliente, como una cuadrícula diferenciada de las demás.
+```
+
+### Historia de usuario 10:
+```
+a. Se elige al mejor gladiador de cada población, en base a un criterio que tome en cuenta las características y los atributos de los gladiadores.
+b. Se envía la información del gladiador elegido a los algoritmos de pathfinding para que sea con estos con los que se calculen las rutas en la matriz.
+```
+
+### Historia de usuario 11:
+```
+a. Se almacena la información de las poblaciones en distintas bases de datos .txt para luego ser leídas por el algoritmo de mejoramiento genético.
+b. Se considera a la población contenida en las bases de datos como la población inicial sobre la cual será aplicado el algoritmo genético.
+c. Se calcula la función de Fitness para todos los miembros de la población inicial de gladiadores (en base a criterios y factores definidos por el equipo de trabajo).
+d. Se cruzan parejas de gladiadores para generar descendencia, tomando en cuenta solo a los mejores individuos de cada población.
+e. Se le aplica mutación y recombinación a la descendencia previamente generada.
+f. Se introduce esta descendencia en la población de gladiadores.
+e. Se evalúa si la población ya consigue cumplir con el objetivo. De ser así, el algoritmo genético termina. De no conseguirlo, se vuelve a aplicar el algoritmo genético en la siguiente iteración de la simulación.
+```
+
+### Historia de usuario 12:
+```
+a. Se generan dos .txt que sirven como una base de datos para almacenar a los pobladores de las dos generaciones.
+b. Se completan los dos .txt con la información de la población inicial, que es generada aleatoriamente.
+c. Se manejan los dos .txt de manera diferenciada, aplicando los algoritmos de pathfinding que correspondan a cada población.
+```
+
+### Historia de usuario 13:
+```
+a. Se representa de manera gráfica la matriz lógica del servidor. Esto se hace por medio de un ciclo for que dibuja los cuadros del tablero.
+b. Se dividen los cuadros del tablero para que el jugador pueda diferenciar bien la posición en la que se encuentran los gladiadores.
+```
+
+### Historia de usuario 14:
+```
+a. 
