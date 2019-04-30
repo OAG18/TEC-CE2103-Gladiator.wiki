@@ -1,1 +1,1 @@
-.
+Para ver los problemas encontrados, por favor dirigirse al apartado de **Issues** aquí
