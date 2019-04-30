@@ -84,3 +84,10 @@ c. Se especifica a los nodos de la matriz que ahora contienen un objeto de tipo 
 ### Historia de usuario 8:
 ```
 a. Se define el tipo de cada torre que se crea en las distintas iteraciones de la simulación.
+b. Se define el comportamiento de cada tipo de torre, ya que cada una tiene un alcance y cantidad de daño diferente.
+```
+
+### Historia de usuario 9:
+```
+a. Se programa para que el movimiento de los jugadores inicie en la esquina superior izquierda de la matriz de juego.
+b. Se representa esta zona inicial 
