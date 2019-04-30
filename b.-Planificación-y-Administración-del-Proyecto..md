@@ -126,4 +126,30 @@ b. Se dividen los cuadros del tablero para que el jugador pueda diferenciar bien
 
 ### Historia de usuario 14:
 ```
-a. 
+a. Se programan los algoritmos de pathfinding (A* y Backtracking).
+b. Se le otorga un algoritmo de pathfinding a cada una de las poblaciones de gladiadores.
+c. Se calcula la ruta más óptima para salir de la zona de intimidación por cada iteración de la simulación.
+```
+
+### Historia de usuario 15:
+```
+a. Se programa una matriz del tamaño solicitado en la especificación del proyecto (10x10) de objetos de tipo nodo.
+b. Se colocan torres enemigas en los objetos de tipo nodo que conforman a la matriz.
+c. Se colocan a los gladiadores en los objetos de tipo nodo que conforman la matriz.
+```
+
+### Historia de usuario 16:
+```
+a. Se colocan imágenes alusivas a la Antigua Roma dentro de la interfaz gráfica del cliente.
+b. Se coloca música de fondo alusiva a la Antigua Roma dentro de la interfaz gráfica del cliente.
+```
+
+### Historia de usuario 17:
+```
+a. Se envía la información de cada generación que ha sido enviada dentro de la zona de intimidación al cliente, para que este pueda graficar los datos.
+b. Se coloca en la interfaz un gráfico de función Fitness vs número de generación.
+c. Se coloca un punto en el gráfico por cada generación según su puntaje de función Fitness.
+d. Se unen estos puntos para representar la gráfica del avance en las características de las poblaciones de los gladiadores.
+```
+
+***
