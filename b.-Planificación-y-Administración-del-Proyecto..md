@@ -153,3 +153,8 @@ d. Se unen estos puntos para representar la gr√°fica del avance en las caracter√
 ```
 
 ***
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
+</p>
+
+***
