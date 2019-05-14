@@ -45,4 +45,14 @@ Estos son varios algoritmos pertenecientes a la **clase ManejadorArchivos**. Est
 <img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
 </p>
 
+
 ***
+*Algoritmo Genetico*
+Los Algoritmos Genéticos (AGs) son métodos adaptativos que pueden usarse para resolver problemas de búsqueda y optimización. Están basados en el proceso genético de los organismos vivos. ... En la naturaleza los individuos de una población compiten entre si en la búsqueda de recursos tales como comida, agua y refugio.
+Este algoritmo toma cada atributo del gladiador 1  y el gladiador 2, el mismo atributo, luego se convierte a binario como un string, despues de la conversion  se toma del numero mas grande la mitad y esa cantidad del otro numero, asi con una funcion de tomar la misma posicion de el string y unindolos, asi crea un numero nuevo,despues se vuelve a convertir en numero decimal, esto se sucede con cada atributo.
+![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Genetico_1.png)
+![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Genetico_2.png)
+![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Genetico_3.png)
+![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Genetico_4.png)
+![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Genetico_5.png)
+![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Genetico_6.png)
