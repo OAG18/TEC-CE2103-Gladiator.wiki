@@ -56,3 +56,9 @@ Este algoritmo toma cada atributo del gladiador 1  y el gladiador 2, el mismo at
 ![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Genetico_4.png)
 ![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Genetico_5.png)
 ![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Genetico_6.png)
+
+
+
+*Algoritmo Backtracking*
+Este algoritmo se encarga de encontrar la ruta mas corta vorazmente, tomando como principio siempre a la derecha luego abajo y posteriormente las diagonales derecha y izquierda en este orden.
+En nuestro proyecto se implementa recursivamente revisando con condicionales la disponibilidad de espacios libres en el orden ya mencionado, para el caso de devolverse el algoritmo llena el espacio sin solución con un indentificador de bloqueo de paso para no en ciclarse en ese lugar sin ruta, de esta manera siempre se intenta encontrar la ruta, al final de la recursividad se retorna un vector con las posiciones por las que el algoritmo encontró la ruta para el gladiador de la segunda población.
