@@ -44,6 +44,9 @@ Estos son varios algoritmos pertenecientes a la **clase ManejadorArchivos**. Est
 ## Algoritmo Genético
 Los Algoritmos Genéticos (AGs) son métodos adaptativos que pueden usarse para resolver problemas de búsqueda y optimización. Están basados en el proceso genético de los organismos vivos. ... En la naturaleza los individuos de una población compiten entre si en la búsqueda de recursos tales como comida, agua y refugio.
 Este algoritmo toma cada atributo del gladiador 1  y el gladiador 2, el mismo atributo, luego se convierte a binario como un string, despues de la conversion  se toma del numero mas grande la mitad y esa cantidad del otro numero, asi con una funcion de tomar la misma posicion de el string y unindolos, asi crea un numero nuevo,despues se vuelve a convertir en numero decimal, esto se sucede con cada atributo.
+Toma cada atributo
+
+
 ![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Genetico_1.png)
 ![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Genetico_2.png)
 ![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Genetico_3.png)
@@ -64,6 +67,9 @@ Es un algoritmo que se recorre a si mismo hasta encontrar una ruta posible, o de
 Se implementa en el cálculo de la ruta a seguir por los gladiadores de la población 1 dentro de la zona de intimidación. Se le ingresa por medio del constructor de su clase correspondiente la matrizJuego con las torres previamente colocadas, y retorna la mejor ruta en función de la cantidad de movimientos que se deban realizar. 
 Este algoritmo también es utilizado en el método que coloca las torres en la matriz. Es el encargado de validar que las posibles torres colocadas dejen al menos una ruta para los gladiadores.
 
+## Algoritmo quicksort
+Algoritmo de búsqueda que se utiliza para el ordenamiento del vector de los gladiadores para el uso del funcionamiento del algoritmo genético.
+El ordenamiento rápido (quicksort en inglés) es un algoritmo basado en la técnica de divide y vencerás, que permite, en promedio, ordenar n elementos en un tiempo proporcional a n log n. Esta es la técnica de ordenamiento más rápida conocida. Fue desarrollada por C. Antony R. Hoare en 1960. El algoritmo original es recursivo, pero se utilizan versiones iterativas para mejorar su rendimiento (los algoritmos recursivos son en general más lentos que los iterativos, y consumen más recursos).
 
 ***
 <p align="center">
