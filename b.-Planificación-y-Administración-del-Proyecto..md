@@ -152,10 +152,12 @@ c. Se coloca un punto en el gráfico por cada generación según su puntaje de f
 d. Se unen estos puntos para representar la gráfica del avance en las características de las poblaciones de los gladiadores.
 ```
 
+## Diagrama de criticalidad y secuencia:
+![Criticalidad y secuencia](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Diagrama%20en%20blanco.png)
+
 ***
 <p align="center">
 <img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
 </p>
 
 ***
-![Criticalidad y secuencia](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Diagrama%20en%20blanco.png)
