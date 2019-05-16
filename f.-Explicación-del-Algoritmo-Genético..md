@@ -1,3 +1,4 @@
+***
 
 ➔ Identificador único: ID este numero se genera con un numero aleatorio de 10000000 hasta 99999999.
 
@@ -16,3 +17,10 @@
 ➔ Fuerza en tronco inferior: Con el cruce genético por la función de cruce binario se obtiene un nuevo numero binario el cual se convierte a decimal el cual va a ser el valor de este atributo.
 
 ➔ Resistencia: Es calculado utilizando los atributos edad se multiplica por 0.18, inteligencia emocional se multiplica por 0.24, condición física se multiplica por 0.24, fuerza en tronco superior se multiplica por 0.17 y fuerza en tronco inferior se multiplica por 0.17, el cual da un numero del 0 al 100 por ser calculado en porcentajes.
+
+***
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
+</p>
+
+***
