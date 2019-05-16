@@ -43,8 +43,8 @@ Estos son varios algoritmos pertenecientes a la **clase ManejadorArchivos**. Est
 
 ## Algoritmo Genético
 Los Algoritmos Genéticos (AGs) son métodos adaptativos que pueden usarse para resolver problemas de búsqueda y optimización. Están basados en el proceso genético de los organismos vivos. ... En la naturaleza los individuos de una población compiten entre si en la búsqueda de recursos tales como comida, agua y refugio.
-Este algoritmo toma cada atributo del gladiador 1  y el gladiador 2, el mismo atributo, luego se convierte a binario como un string, despues de la conversion  se toma del numero mas grande la mitad y esa cantidad del otro numero, asi con una funcion de tomar la misma posicion de el string y unindolos, asi crea un numero nuevo,despues se vuelve a convertir en numero decimal, esto se sucede con cada atributo.
-Toma cada atributo
+Este algoritmo toma cada atributo del gladiador 1  y el gladiador 2, el mismo atributo, luego se convierte a binario como un string, después de la conversión  se toma del numero mas grande la mitad y esa cantidad del otro numero, asi con una función de tomar la misma posición de el string y uniéndolos, así crea un numero nuevo,después se vuelve a convertir en numero decimal, esto se sucede con cada atributo.
+Toma cada atributo se toma y se convierte a numero binario para tomarlo como genes, esto se compara a ver cual es más grande y se toma la mitad de el, luego se compara con el tamaño del otro para no indexar afuera del string, esto por medio de un for se intercalan las posiciones así generando un nuevo numero binario que serian los genes nuevos del hijo  esto se vuelve a convertir a base decimal, asignandose al atributo que se calculo y asi interativamente se generan todos los hijos nuevos con los mejores gladiadores.
 
 
 ![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Genetico_1.png)
