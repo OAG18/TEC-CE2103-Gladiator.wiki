@@ -1,3 +1,5 @@
+***
+
 ![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Plan%20de%20iteraciones.png)
 
 
