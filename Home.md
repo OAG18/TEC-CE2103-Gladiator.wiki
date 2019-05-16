@@ -6,10 +6,10 @@
 ***
 
 ### Equipo:
-* **Oscar Araya Garbanzo** - *Desarrollador* - [OscarAraya18](https://github.com/OscarAraya18)
-* **Kevin Acevedo Rodríguez** - *Desarrollador* - [KeviinAcevedox](https://github.com/KeviinAcevedox)
-* **Saymon Astúa Madrigal** - *Desarrollador* - [astuaTEC](https://github.com/astuaTEC)
-* **Kennet Mora Prado** - *Desarrollador* - [KennetMP](https://github.com/KennetMP)
+* **Oscar Araya Garbanzo** - 2018002998 - *Desarrollador* - [OscarAraya18](https://github.com/OscarAraya18)
+* **Kevin Acevedo Rodríguez** - 2018148661 -  *Desarrollador* - [KeviinAcevedox](https://github.com/KeviinAcevedox)
+* **Saymon Astúa Madrigal** - 2018143188 - *Desarrollador* - [astuaTEC](https://github.com/astuaTEC)
+* **Kennet Mora Prado** - 2018072063 - *Desarrollador* - [KennetMP](https://github.com/KennetMP)
 
 ### Responsable Técnico:
 * **Luis Diego Noguera Mena** - *Profesor del Curso*
