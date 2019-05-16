@@ -158,3 +158,4 @@ d. Se unen estos puntos para representar la gr√°fica del avance en las caracter√
 </p>
 
 ***
+![Criticalidad y secuencia](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Diagrama%20en%20blanco.png)
