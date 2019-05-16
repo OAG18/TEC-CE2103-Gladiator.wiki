@@ -40,14 +40,8 @@ Este algoritmo es un método perteneciente a la **clase Matriz**. Calcula la **d
 
 Estos son varios algoritmos pertenecientes a la **clase ManejadorArchivos**. Esta clase se encarga de la **creación de archivos .txt** que funcionan como bases de datos para **guardar la información** de las dos poblaciones de gladiadores. La finalidad de estas bases de datos es almacenar y representar por cada iteración el **comportamiento y estadísticas genéticas** pertenecientes a **cada generación** de estas poblaciones. La principal utilidad es **graficar** al final de la simulación el mejoramiento genético de las características, desde que se generó la población inicial, **hasta que se cumplió con el objetivo** (salir de la zona de intimidación). En cuanto a funcionamiento, el constructor recibe como parámetro el nombre del archivo a crear dentro del módulo de bases de datos del proyecto, además de agregarle la terminación del documento de texto. Luego, se verifica que el archivo no exista, por medio del método **verificarExistenciaArchivo**. De no existir, se procede a crear el txt con el nombre contenido en el atributo ruta, con una estructura **"../recursos/basesDeDatos/nombreDelArchivo.txt"**. Finalmente, si se quiere escribir en esta base de datos, se llama al método **escribirEnArchivo**, que recibe por parámetro el mensaje, y luego de abrir el archivo solicitado con el atributo ruta, lo **agrega en la última línea**.
 
-***
-<p align="center">
-<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
-</p>
 
-
-***
-*Algoritmo Genetico*
+## Algoritmo Genético
 Los Algoritmos Genéticos (AGs) son métodos adaptativos que pueden usarse para resolver problemas de búsqueda y optimización. Están basados en el proceso genético de los organismos vivos. ... En la naturaleza los individuos de una población compiten entre si en la búsqueda de recursos tales como comida, agua y refugio.
 Este algoritmo toma cada atributo del gladiador 1  y el gladiador 2, el mismo atributo, luego se convierte a binario como un string, despues de la conversion  se toma del numero mas grande la mitad y esa cantidad del otro numero, asi con una funcion de tomar la misma posicion de el string y unindolos, asi crea un numero nuevo,despues se vuelve a convertir en numero decimal, esto se sucede con cada atributo.
 ![](https://github.com/OscarAraya18/GladiatorCE2103/blob/master/Genetico_1.png)
@@ -59,6 +53,21 @@ Este algoritmo toma cada atributo del gladiador 1  y el gladiador 2, el mismo at
 
 
 
-*Algoritmo Backtracking*
+## Algoritmo Backtracking
 Este algoritmo se encarga de encontrar la ruta mas corta vorazmente, tomando como principio siempre a la derecha luego abajo y posteriormente las diagonales derecha y izquierda en este orden.
 En nuestro proyecto se implementa recursivamente revisando con condicionales la disponibilidad de espacios libres en el orden ya mencionado, para el caso de devolverse el algoritmo llena el espacio sin solución con un indentificador de bloqueo de paso para no en ciclarse en ese lugar sin ruta, de esta manera siempre se intenta encontrar la ruta, al final de la recursividad se retorna un vector con las posiciones por las que el algoritmo encontró la ruta para el gladiador de la segunda población.
+
+
+## aStarSearch():
+Algoritmo encargado de calcular la ruta a seguir por los gladiadores, basado en los conceptos de Pathfinding A*.
+Es un algoritmo que se recorre a si mismo hasta encontrar una ruta posible, o determinar que no hay un camino a seguir para llegar a la salida. Primero, se toma la posición inicial y se agrega a una lista cerrada de posiciones, desde la cual se evalúan sus posiciones adyacentes en las 8 direcciones (N, S, E, O, NO, NE, SE, SO) para ver si tienen obstáculos o si ya se han considerado. Cada celda de la matriz a la cual se quiere mover tiene un valor G (cambiante, se determina desde la posición actual) y un valor H (constante, definido por la distancia entre ese punto y la salida). El A* considera que posición supone un menor costo de F (suma de G y H), y se mueve hasta ahí. Luego, en la nueva posición se considera si la ruta se puede mejorar desde alguna de las otras 8 direcciones posibles, y en caso de ser así, se hace un recalculo de la ruta tomando en cuenta el estado padre (desde el nodo que se vino) de la posición idónea. El algoritmo finaliza si se consigue llegar a la celda final en la lista abierta, es decir, que se puede mover desde el estado actual hasta la salida de la zona de intimidación. La ruta es retornada tomando desde el punto final, recorriendo toda su generación de estados padre, hasta llegar al punto de salida.
+Se implementa en el cálculo de la ruta a seguir por los gladiadores de la población 1 dentro de la zona de intimidación. Se le ingresa por medio del constructor de su clase correspondiente la matrizJuego con las torres previamente colocadas, y retorna la mejor ruta en función de la cantidad de movimientos que se deban realizar. 
+Este algoritmo también es utilizado en el método que coloca las torres en la matriz. Es el encargado de validar que las posibles torres colocadas dejen al menos una ruta para los gladiadores.
+
+
+***
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
+</p>
+
+***
